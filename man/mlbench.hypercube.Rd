@@ -1,5 +1,4 @@
 \name{mlbench.hypercube}
-\alias{mlbench.corners}
 \alias{mlbench.hypercube}
 \alias{hypercube}
 \title{Corners of Hypercube}
