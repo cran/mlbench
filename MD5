@@ -1,10 +1,10 @@
-7ed9ff706ba0d2bd14339df994c95742 *DESCRIPTION
+f5c02a45d7ef5996cbdffc7f31f03b25 *DESCRIPTION
 8db9003163836431093fd7027fb3a171 *NAMESPACE
-659e2dd8c8ee970032f3b283af25914d *NEWS
+1d27d10833a0644d15a3f0c670f8c2ac *NEWS
 2734c030e41f8019f8a2339b11d041f5 *R/mlbench-class.R
 1bee7ea370a599f2609f58254396e178 *R/mlbench-regression.R
 ae147758961adbbc2788fb79f64c1dc5 *README
-5549e0868bc4b8b4d99cb9545908724b *build/partial.rdb
+13f98db81a5fb394adabaed9a86e165c *build/partial.rdb
 53fd51b8c857289f0f2507c97cd41e35 *data/BostonHousing.rda
 dc4f562e4afa3ca3372a8fc5c495b092 *data/BostonHousing2.rda
 cee43a66cd3429b38e853fe5f6fb48de *data/BreastCancer.rda
@@ -14,8 +14,6 @@ a1584146ac49c8ee3d49110d9ad1df81 *data/HouseVotes84.rda
 dfa66a07b9afb08eb50843b6bee5ef6d *data/Ionosphere.rda
 4416b6e44f411f72d5438e0940f84d7d *data/LetterRecognition.rda
 0f5f0d96ab8d30df04858c84f47d1ac5 *data/Ozone.rda
-5016c78d38f9880aecd4e8cbf40f7de5 *data/PimaIndiansDiabetes.rda
-9bf796ae369ed3876399432af0446730 *data/PimaIndiansDiabetes2.rda
 924cabb11d4d3a89fe219e54a5c464c5 *data/Satellite.rda
 4b7d25c1cd3e561d01110d49a9790648 *data/Servo.rda
 5844bbbf5e82f368f72f63f7a27b5718 *data/Shuttle.rda
@@ -35,7 +33,6 @@ fa66b884ee644b5ec8601e4cf2051295 *man/Glass.Rd
 3882bd1689d50962c2dc94114037060e *man/Ionosphere.Rd
 8569e20f8cfb8dbf47cde3b1939573a1 *man/LetterRecognition.Rd
 b167450697f7e7c06501e242cb5ea718 *man/Ozone.Rd
-fb8f88f410da7f231c531b86868a81ad *man/PimaIndiansDiabetes.Rd
 9e294626ee523a2614432cfbf1e9a5d1 *man/Satellite.Rd
 5e33388daaa384f67159315cfd44405c *man/Servo.Rd
 ea0e972a66893f385bb19822d0c135bb *man/Shuttle.Rd

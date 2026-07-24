@@ -1,3 +1,9 @@
+Changes in Version 2.1-10
+
+  o Removed the Pima Indians Diabetes data sets, following their
+    removals from the UCI Repository Of Machine Learning Repository.
+
+
 Changes in Version 2.1-9
 
   o mlbench.corners() was finally removed.
