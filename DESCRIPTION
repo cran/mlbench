@@ -1,5 +1,5 @@
 Package: mlbench
-Version: 2.1-10
+Version: 2.1-11
 Title: Machine Learning Benchmark Problems
 Authors@R: c(person("Friedrich", "Leisch", role = "aut",
 		    comment = c(ORCID = "0000-0001-7278-1983",
@@ -7,7 +7,10 @@ Authors@R: c(person("Friedrich", "Leisch", role = "aut",
              person("Evgenia", "Dimitriadou", role = "aut"),
              person("Kurt", "Hornik", role = "cre",
                     email = "Kurt.Hornik@R-project.org",
-                    comment = c(ORCID = "0000-0003-4198-9911")))
+                    comment = c(ORCID = "0000-0003-4198-9911")),
+             person("Matthias", "Templ", role = "ctb",
+                    email = "matthias.templ@gmail.com",
+                    comment = c(ORCID = "0000-0002-8638-5276")))
 Description: A collection of artificial and real-world machine learning
         benchmark problems, including, e.g., several
         data sets from the UCI repository.
@@ -16,11 +19,12 @@ License: GPL-2
 Suggests: lattice
 ZipData: No
 NeedsCompilation: yes
-Packaged: 2026-07-23 10:33:30 UTC; hornik
+Packaged: 2026-08-14 17:53:25 UTC; hornik
 Author: Friedrich Leisch [aut] (ORCID: <https://orcid.org/0000-0001-7278-1983>,
     maintainer up to 2024),
   Evgenia Dimitriadou [aut],
-  Kurt Hornik [cre] (ORCID: <https://orcid.org/0000-0003-4198-9911>)
+  Kurt Hornik [cre] (ORCID: <https://orcid.org/0000-0003-4198-9911>),
+  Matthias Templ [ctb] (ORCID: <https://orcid.org/0000-0002-8638-5276>)
 Maintainer: Kurt Hornik <Kurt.Hornik@R-project.org>
 Repository: CRAN
-Date/Publication: 2026-07-24 05:02:49 UTC
+Date/Publication: 2026-08-14 18:21:31 UTC
