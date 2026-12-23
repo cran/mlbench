@@ -1,4 +1,4 @@
-useDynLib(mlbench)
+useDynLib("mlbench", .registration = TRUE, .fixes = "C_")
 
 importFrom("graphics", "pairs")
 importFrom("stats", "mahalanobis", "rnorm", "runif")
